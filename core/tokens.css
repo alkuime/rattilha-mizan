@@ -1,0 +1,24 @@
+/* نواة رتّلها المشتركة 1.0.0 — الألوان والخطوط والوضع الداكن.
+   كل تطبيق يغيّر --brand و --brand-2 فقط في app.css */
+@font-face{font-family:"Cairo";src:url("../assets/fonts/cairo.woff2") format("woff2");font-weight:200 1000;font-display:swap}
+:root{
+  --brand:#0369A1;--brand-2:#075985;--brand-soft:#E0F2FE;
+  --gold:#C9A227;--gold-soft:#FBF3D5;
+  --bg:#FAF8F3;--surface:#FFFFFF;--ink:#1C1917;--muted:#6B645C;--line:#E7E1D6;
+  --ok:#15803D;--warn:#B45309;
+  --radius:18px;--shadow:0 6px 24px rgba(28,25,23,.08);
+  --ui:"Cairo",system-ui,sans-serif;--q-size:40px;
+}
+[data-theme="paper"]{--bg:#F6ECD6;--surface:#FFFBEF;--line:#E6D7B5}
+[data-theme="dark"]{--bg:#0F1419;--surface:#1A2129;--ink:#ECE7DF;--muted:#A39C92;--line:#2C3540;--brand-soft:#0C2A3D;--gold-soft:#3A2F10;--shadow:none}
+@media (prefers-color-scheme:dark){[data-theme="auto"]{--bg:#0F1419;--surface:#1A2129;--ink:#ECE7DF;--muted:#A39C92;--line:#2C3540;--brand-soft:#0C2A3D;--gold-soft:#3A2F10;--shadow:none}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--ui);-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;cursor:pointer}
+.btn{border:0;border-radius:14px;padding:14px 20px;font-weight:700;font-size:17px;background:var(--brand);color:#fff;min-height:52px}
+.btn.ghost{background:var(--surface);color:var(--brand);border:1.5px solid var(--line)}
+.btn.gold{background:var(--gold);color:#241A00}
+.btn:disabled{opacity:.5}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.muted{color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
